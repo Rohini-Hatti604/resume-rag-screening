@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+
+# Build output
+dist/
+build/
+
+# Env and secrets
+.env
+backend/.env
+frontend/.env
+
+# IDE
+.vscode/
+.DS_Store
